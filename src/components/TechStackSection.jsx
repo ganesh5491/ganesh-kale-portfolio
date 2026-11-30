@@ -64,7 +64,7 @@ export default function TechStackSection() {
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3 sm:gap-4 max-w-6xl mx-auto">
           {filteredTech.map((tech, idx) => (
             <RevealOnScroll key={tech.name + idx} delay={(idx % 12) * 25} direction="up">
-              <div className="flex flex-col items-center justify-center text-center p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800/90 shadow-xs hover:shadow-lg hover:border-blue-500/50 hover:-translate-y-1 transition-all duration-300 group cursor-default h-full min-h-[110px] sm:min-h-[120px]">
+              <div className="flex flex-col items-center justify-center text-center p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800/90 shadow-xs hover:shadow-lg hover:border-blue-500/50 hover:-translate-y-1 transition-all duration-300 group cursor-default h-full min-h-[100px] sm:min-h-[108px]">
                 
                 {/* Tech Icon Container */}
                 <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-100 dark:border-slate-700/60 flex items-center justify-center mb-2 group-hover:scale-110 transition-transform flex-shrink-0">
@@ -74,11 +74,6 @@ export default function TechStackSection() {
                 {/* Tech Name */}
                 <span className="text-xs font-bold text-[var(--text-heading)] group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors leading-tight line-clamp-2 px-1">
                   {tech.name}
-                </span>
-
-                {/* Domain Category Label */}
-                <span className="text-[10px] font-medium text-slate-400 dark:text-slate-500 mt-1 line-clamp-1">
-                  {tech.category}
                 </span>
 
               </div>
