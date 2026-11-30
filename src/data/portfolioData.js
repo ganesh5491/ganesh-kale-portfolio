@@ -173,40 +173,114 @@ export const servicesList = [
     description: "Custom enterprise CRM & ERP platforms with workflow automation, dashboards, and role management.",
     icon: "database",
     color: "emerald"
-  },
-  {
-    id: "ui-ux",
-    title: "UI/UX Implementation",
-    description: "Pixel-perfect, modern and responsive designs from Figma to code.",
-    icon: "wand",
-    color: "purple"
   }
 ];
 
 export const techStackCategories = [
   "All",
-  "Frontend",
-  "Backend",
-  "Database",
-  "Tools & DevOps"
+  "Languages",
+  "Frameworks & Tech",
+  "Databases",
+  "API & Security",
+  "DevOps & Cloud",
+  "Testing & Tools",
+  "Core Concepts"
+];
+
+export const techStackGrouped = [
+  {
+    category: "Languages",
+    title: "Programming Languages",
+    description: "Core languages for system development, data scripts, and high-performance web platforms.",
+    skills: ["Java", "Python", "JavaScript"]
+  },
+  {
+    category: "Frameworks & Tech",
+    title: "Frameworks & Technologies",
+    description: "Modern full-stack frameworks and runtimes for building resilient applications.",
+    skills: ["Spring Boot", "React.js", "Node.js", "Express.js"]
+  },
+  {
+    category: "Databases",
+    title: "Databases & Storage",
+    description: "Relational SQL and distributed NoSQL databases with caching layers.",
+    skills: ["MySQL", "PostgreSQL", "Microsoft SQL Server", "MongoDB", "Redis"]
+  },
+  {
+    category: "API & Security",
+    title: "API & Security",
+    description: "Standards and authentication protocols for secure, enterprise-grade data transactions.",
+    skills: ["RESTful API Design", "API Integration", "JWT", "OAuth 2.0", "RBAC", "Exception Handling"]
+  },
+  {
+    category: "DevOps & Cloud",
+    title: "DevOps, Cloud & Deployment",
+    description: "Containerization, cloud infrastructure, and automated deployment workflows.",
+    skills: ["Docker", "Git", "GitHub", "AWS (EC2, IAM, RDS, S3)", "cPanel", "CI/CD"]
+  },
+  {
+    category: "Testing & Tools",
+    title: "Testing & Development Tools",
+    description: "Developer tooling, API documentation, testing, and modern AI accelerators.",
+    skills: ["Postman", "Swagger", "VS Code", "Android Studio", "Antigravity", "OpenAI Codex"]
+  },
+  {
+    category: "Core Concepts",
+    title: "Core Concepts",
+    description: "Foundational software engineering principles, architecture, and methodologies.",
+    skills: ["OOP", "Data Structures & Algorithms", "DBMS", "System Design", "Agile Development"]
+  }
 ];
 
 export const allTechnologies = [
-  { name: "React", category: "Frontend" },
-  { name: "Next.js", category: "Frontend" },
-  { name: "HTML", category: "Frontend" },
-  { name: "CSS", category: "Frontend" },
-  { name: "Tailwind CSS", category: "Frontend" },
-  { name: "JavaScript", category: "Frontend" },
-  { name: "Node.js", category: "Backend" },
-  { name: "PHP", category: "Backend" },
-  { name: "Java", category: "Backend" },
-  { name: "Spring Boot", category: "Backend" },
-  { name: "MySQL", category: "Database" },
-  { name: "MongoDB", category: "Database" },
-  { name: "Git", category: "Tools & DevOps" },
-  { name: "Docker", category: "Tools & DevOps" },
-  { name: "Figma", category: "Tools & DevOps" }
+  // Languages
+  { name: "Java", category: "Languages" },
+  { name: "Python", category: "Languages" },
+  { name: "JavaScript", category: "Languages" },
+
+  // Frameworks & Technologies
+  { name: "Spring Boot", category: "Frameworks & Tech" },
+  { name: "React.js", category: "Frameworks & Tech" },
+  { name: "Node.js", category: "Frameworks & Tech" },
+  { name: "Express.js", category: "Frameworks & Tech" },
+
+  // Databases
+  { name: "MySQL", category: "Databases" },
+  { name: "PostgreSQL", category: "Databases" },
+  { name: "Microsoft SQL Server", category: "Databases" },
+  { name: "MongoDB", category: "Databases" },
+  { name: "Redis", category: "Databases" },
+
+  // API & Security
+  { name: "RESTful API Design", category: "API & Security" },
+  { name: "API Integration", category: "API & Security" },
+  { name: "JWT", category: "API & Security" },
+  { name: "OAuth 2.0", category: "API & Security" },
+  { name: "RBAC", category: "API & Security" },
+  { name: "Exception Handling", category: "API & Security" },
+
+  // DevOps, Cloud & Deployment
+  { name: "Docker", category: "DevOps & Cloud" },
+  { name: "Git", category: "DevOps & Cloud" },
+  { name: "GitHub", category: "DevOps & Cloud" },
+  { name: "AWS (EC2, IAM, RDS, S3)", category: "DevOps & Cloud" },
+  { name: "cPanel", category: "DevOps & Cloud" },
+  { name: "CI/CD", category: "DevOps & Cloud" },
+
+  // Testing & Development Tools
+  { name: "Postman", category: "Testing & Tools" },
+  { name: "Swagger", category: "Testing & Tools" },
+  { name: "VS Code", category: "Testing & Tools" },
+  { name: "Android Studio", category: "Testing & Tools" },
+  { name: "Antigravity", category: "Testing & Tools" },
+  { name: "OpenAI Codex", category: "Testing & Tools" },
+
+  // Core Concepts
+  { name: "OOP", category: "Core Concepts" },
+  { name: "Data Structures & Algorithms", category: "Core Concepts" },
+  { name: "DBMS", category: "Core Concepts" },
+  { name: "System Design", category: "Core Concepts" },
+  { name: "Agile Development", category: "Core Concepts" }
 ];
 
 export const processSteps = [

@@ -1,0 +1,381 @@
+{
+  "personalInfo": {
+    "name": "Ganesh Kale",
+    "role": "Full Stack Developer",
+    "title": "Full Stack Web Developer",
+    "email": "ganeshkale030303@gmail.com",
+    "phone": "9028441589",
+    "phoneFormatted": "+91 90284 41589",
+    "location": "Pune, Maharashtra, India",
+    "availability": "Available for work",
+    "yearsExperience": "2+",
+    "websitesDelivered": "10+",
+    "happyClients": "5+",
+    "clientSatisfaction": "100%",
+    "socialLinks": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "mailto:ganeshkale030303@gmail.com",
+      "whatsapp": "https://wa.me/919028441589"
+    }
+  },
+  "hero": {
+    "badge": "Full Stack Web Developer",
+    "headline": "I build modern websites that create real impact.",
+    "subtitle": "Full Stack Developer focused on building high-performing, scalable and visually stunning websites and web applications using React, Next.js, Node.js, PHP and more.",
+    "ctaPrimary": {
+      "label": "View My Work",
+      "href": "#projects"
+    },
+    "ctaSecondary": {
+      "label": "Download CV",
+      "action": "openResumeModal"
+    },
+    "stats": [
+      { "value": "2+", "label": "Years Experience" },
+      { "value": "10+", "label": "Websites Delivered" },
+      { "value": "5+", "label": "Happy Clients" },
+      { "value": "100%", "label": "Client Satisfaction" }
+    ]
+  },
+  "about": {
+    "badge": "About Me",
+    "headline": "Web Developer who turns ideas into digital experiences.",
+    "bio": "I'm Ganesh Kale, a Full Stack Developer with a strong focus on website development, web applications and business solutions. I enjoy creating clean, modern and user-friendly websites that help businesses grow online.",
+    "stats": [
+      { "value": "2+", "label": "Years Experience" },
+      { "value": "10+", "label": "Projects Completed" },
+      { "value": "5+", "label": "Happy Clients" },
+      { "value": "100%", "label": "Client Satisfaction" }
+    ]
+  },
+  "workExperience": [
+    {
+      "id": "full-stack-developer",
+      "company": "Professional Experience",
+      "role": "Full Stack Developer",
+      "period": "2+ Years Experience",
+      "location": "Pune, Maharashtra, India",
+      "summary": "2+ years of hands-on experience engineering high-performance web applications, business portals, CRM, and LMS platforms. Specialized in building scalable, production-ready solutions using React, Next.js, Node.js, and MySQL with clean architecture.",
+      "highlights": [
+        "Developing and maintaining web applications, client portals, CRM, and LMS systems.",
+        "Engineering modern, mobile-first frontends with React, Next.js, and Tailwind CSS.",
+        "Designing scalable RESTful APIs, backend architecture, and relational databases with Node.js & MySQL.",
+        "Focus on performance optimization, clean code practices, and timely client delivery."
+      ],
+      "skills": ["React", "Next.js", "Node.js", "MySQL", "Tailwind CSS", "JavaScript", "REST APIs"]
+    }
+  ],
+  "services": [
+    {
+      "id": "business-websites",
+      "number": "01",
+      "tag": "DIGITAL PRESENCE",
+      "title": "High-Converting Business Websites",
+      "description": "Bespoke corporate websites and digital storefronts engineered for market authority. Built with Next.js and React for blazing sub-second load times, mobile perfection, and search engine dominance.",
+      "highlights": ["SEO Optimization", "Sub-Second Performance", "Mobile-First Responsive UI"],
+      "image": "/src/assets/1.png"
+    },
+    {
+      "id": "web-applications",
+      "number": "02",
+      "tag": "CUSTOM DEVELOPMENT",
+      "title": "Custom Web Applications",
+      "description": "From interactive SaaS platforms to client dashboards and portal systems. Engineered with state-of-the-art frontend frameworks, secure backend REST APIs, authentication protocols, and real-time database flow.",
+      "highlights": ["Full-Stack Architecture", "Secure REST APIs", "Enterprise Authentication (JWT/OAuth)"],
+      "image": "/src/assets/2.png"
+    },
+    {
+      "id": "crm-erp-solutions",
+      "number": "03",
+      "tag": "ENTERPRISE SOLUTIONS",
+      "title": "CRM & ERP Business Solutions",
+      "description": "Tailor-made management portals that streamline operations, eliminate repetitive manual tasks, track leads across stages, and deliver live executive analytics with role-based team permissions.",
+      "highlights": ["Workflow Automation", "Lead & Lifecycle Tracking", "Role-Based Access Control (RBAC)"],
+      "image": "/src/assets/3.png"
+    }
+  ],
+  "projectCategories": [
+    "All",
+    "Business Websites",
+    "E-Commerce",
+    "Web Applications",
+    "Enterprise",
+    "Personal"
+  ],
+  "projects": [
+    {
+      "id": "villa-horizon",
+      "title": "Villa Horizon",
+      "subtitle": "Architectural Residence",
+      "category": "Business Websites",
+      "badge": "Featured • Architecture",
+      "badgeColor": "bg-blue-600 text-white",
+      "description": "Framing nature through floor-to-ceiling glass. An architectural estate tour with interactive scroll storytelling, floor plans, and modern luxury aesthetics.",
+      "tags": ["React", "Next.js", "Interactive UI", "Video Tour", "Vercel"],
+      "liveUrl": "https://scroll-villa.vercel.app/",
+      "githubUrl": null,
+      "featured": true,
+      "media": {
+        "type": "video",
+        "video": "/src/assets/villa-video.mp4",
+        "poster": "/src/assets/project-villa.png"
+      }
+    },
+    {
+      "id": "aevora-blue",
+      "title": "Aevora",
+      "subtitle": "Fine Properties & Architectural Residences | Pune",
+      "category": "Business Websites",
+      "badge": "Featured • Real Estate",
+      "badgeColor": "bg-blue-600 text-white",
+      "description": "Discover curated luxury penthouses, private villas, and bespoke riverfront residences across Pune with modern architectural layout.",
+      "tags": ["Next.js", "React", "Tailwind CSS", "Vercel"],
+      "liveUrl": "https://aevora-blue.vercel.app/",
+      "githubUrl": null,
+      "featured": true,
+      "media": {
+        "type": "image",
+        "image": "/src/assets/project-aevora.png"
+      }
+    },
+    {
+      "id": "royal-royce",
+      "title": "Royal Royce",
+      "subtitle": "Detailing Atelier • The Art of Preservation",
+      "category": "Business Websites",
+      "badge": "Luxury Auto & Atelier",
+      "badgeColor": "bg-amber-950/80 text-amber-300 border border-amber-600/40",
+      "description": "A private detailing atelier for the world's most coveted automobiles. High-end automotive studio showcase with consultation booking, cinema gallery, and bespoke service packages.",
+      "tags": ["React", "Node.js", "Tailwind CSS", "Netlify"],
+      "liveUrl": "https://royalroycee.netlify.app/",
+      "githubUrl": null,
+      "featured": false,
+      "media": {
+        "type": "image",
+        "image": "/src/assets/project-royal-royce.png"
+      }
+    },
+    {
+      "id": "zelix-store",
+      "title": "ZELIX",
+      "subtitle": "The Social Hour • Luxury Fashion",
+      "category": "E-Commerce",
+      "badge": "Shopify Store",
+      "badgeColor": "bg-rose-950/80 text-rose-300 border border-rose-500/40",
+      "description": "Bespoke luxury fashion and evening couture boutique built on Shopify. Features seasonal lookbooks, collections showcase, currency conversion, and optimized checkout.",
+      "tags": ["Shopify", "Liquid", "E-Commerce", "Custom Theme"],
+      "liveUrl": "https://ibtfjc-04.myshopify.com/",
+      "githubUrl": null,
+      "featured": false,
+      "media": {
+        "type": "image",
+        "image": "/src/assets/project-zelix.png"
+      }
+    },
+    {
+      "id": "mrugaya-jewellery",
+      "title": "Mrugaya Jewellery",
+      "subtitle": "Exclusive Handcrafted Jewellery",
+      "category": "E-Commerce",
+      "badge": "E-Commerce",
+      "badgeColor": "bg-amber-50 text-amber-700 border border-amber-200",
+      "description": "Discover luxury jewellery at Mrugaya Jewellery. Curated collection of handcrafted gold, silver and bespoke bridal designs.",
+      "tags": ["React", "E-Commerce", "Tailwind CSS", "Netlify"],
+      "liveUrl": "https://mrugayajewellery.netlify.app/",
+      "githubUrl": null,
+      "featured": false,
+      "media": {
+        "type": "image",
+        "image": "/src/assets/project-mrugaya.png"
+      }
+    },
+    {
+      "id": "trekking-maharashtra",
+      "title": "Maharashtra Trekking Company",
+      "subtitle": "Book Sahyadri Treks via WhatsApp",
+      "category": "Business Websites",
+      "badge": "Booking & Travel",
+      "badgeColor": "bg-emerald-50 text-emerald-600 border border-emerald-200",
+      "description": "Book Sahyadri fort treks, valley trails and peak climbs in Maharashtra. Instant WhatsApp booking integration with modern UI — no forms.",
+      "tags": ["React", "Tailwind CSS", "WhatsApp API", "Netlify"],
+      "liveUrl": "https://trekkinggk-company.netlify.app/",
+      "githubUrl": null,
+      "featured": false,
+      "media": {
+        "type": "image",
+        "image": "/src/assets/project-trekking.png"
+      }
+    }
+  ],
+  "techStackGrouped": [
+    {
+      "category": "Languages",
+      "title": "Programming Languages",
+      "description": "Core languages for system development, data scripts, and high-performance web platforms.",
+      "skills": ["Java", "Python", "JavaScript"]
+    },
+    {
+      "category": "Frameworks & Tech",
+      "title": "Frameworks & Technologies",
+      "description": "Modern full-stack frameworks and runtimes for building resilient applications.",
+      "skills": ["Spring Boot", "React.js", "Node.js", "Express.js"]
+    },
+    {
+      "category": "Databases",
+      "title": "Databases & Storage",
+      "description": "Relational SQL and distributed NoSQL databases with caching layers.",
+      "skills": ["MySQL", "PostgreSQL", "Microsoft SQL Server", "MongoDB", "Redis"]
+    },
+    {
+      "category": "API & Security",
+      "title": "API & Security",
+      "description": "Standards and authentication protocols for secure, enterprise-grade data transactions.",
+      "skills": ["RESTful API Design", "API Integration", "JWT", "OAuth 2.0", "RBAC", "Exception Handling"]
+    },
+    {
+      "category": "DevOps & Cloud",
+      "title": "DevOps, Cloud & Deployment",
+      "description": "Containerization, cloud infrastructure, and automated deployment workflows.",
+      "skills": ["Docker", "Git", "GitHub", "AWS (EC2, IAM, RDS, S3)", "cPanel", "CI/CD"]
+    },
+    {
+      "category": "Testing & Tools",
+      "title": "Testing & Development Tools",
+      "description": "Developer tooling, API documentation, testing, and modern AI accelerators.",
+      "skills": ["Postman", "Swagger", "VS Code", "Android Studio", "Antigravity", "OpenAI Codex"]
+    },
+    {
+      "category": "Core Concepts",
+      "title": "Core Concepts",
+      "description": "Foundational software engineering principles, architecture, and methodologies.",
+      "skills": ["OOP", "Data Structures & Algorithms", "DBMS", "System Design", "Agile Development"]
+    }
+  ],
+  "allTechnologies": [
+    { "name": "Java", "category": "Languages" },
+    { "name": "Python", "category": "Languages" },
+    { "name": "JavaScript", "category": "Languages" },
+    { "name": "Spring Boot", "category": "Frameworks & Tech" },
+    { "name": "React.js", "category": "Frameworks & Tech" },
+    { "name": "Node.js", "category": "Frameworks & Tech" },
+    { "name": "Express.js", "category": "Frameworks & Tech" },
+    { "name": "MySQL", "category": "Databases" },
+    { "name": "PostgreSQL", "category": "Databases" },
+    { "name": "Microsoft SQL Server", "category": "Databases" },
+    { "name": "MongoDB", "category": "Databases" },
+    { "name": "Redis", "category": "Databases" },
+    { "name": "RESTful API Design", "category": "API & Security" },
+    { "name": "API Integration", "category": "API & Security" },
+    { "name": "JWT", "category": "API & Security" },
+    { "name": "OAuth 2.0", "category": "API & Security" },
+    { "name": "RBAC", "category": "API & Security" },
+    { "name": "Exception Handling", "category": "API & Security" },
+    { "name": "Docker", "category": "DevOps & Cloud" },
+    { "name": "Git", "category": "DevOps & Cloud" },
+    { "name": "GitHub", "category": "DevOps & Cloud" },
+    { "name": "AWS (EC2, IAM, RDS, S3)", "category": "DevOps & Cloud" },
+    { "name": "cPanel", "category": "DevOps & Cloud" },
+    { "name": "CI/CD", "category": "DevOps & Cloud" },
+    { "name": "Postman", "category": "Testing & Tools" },
+    { "name": "Swagger", "category": "Testing & Tools" },
+    { "name": "VS Code", "category": "Testing & Tools" },
+    { "name": "Android Studio", "category": "Testing & Tools" },
+    { "name": "Antigravity", "category": "Testing & Tools" },
+    { "name": "OpenAI Codex", "category": "Testing & Tools" },
+    { "name": "OOP", "category": "Core Concepts" },
+    { "name": "Data Structures & Algorithms", "category": "Core Concepts" },
+    { "name": "DBMS", "category": "Core Concepts" },
+    { "name": "System Design", "category": "Core Concepts" },
+    { "name": "Agile Development", "category": "Core Concepts" }
+  ],
+  "processSteps": [
+    {
+      "step": "01",
+      "title": "Understand Requirements",
+      "description": "Discuss goals, target audience and key features.",
+      "icon": "clipboard-list"
+    },
+    {
+      "step": "02",
+      "title": "Design & Plan",
+      "description": "Create UI/UX design and technical architecture.",
+      "icon": "layout"
+    },
+    {
+      "step": "03",
+      "title": "Development",
+      "description": "Build using modern technologies with clean and scalable code.",
+      "icon": "code"
+    },
+    {
+      "step": "04",
+      "title": "Testing & Deployment",
+      "description": "Test for performance, SEO and deploy to live server.",
+      "icon": "rocket"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "quote": "Ganesh built an intuitive trekking booking platform with instant WhatsApp integration. Our booking conversions increased significantly and user feedback has been tremendous.",
+      "author": "Founder & Director",
+      "company": "Maharashtra Trekking Company",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "quote": "Working with Ganesh was a seamless experience. He delivered a stunning, high-converting luxury jewellery platform ahead of schedule.",
+      "author": "Founder & Director",
+      "company": "Mrugaya Jewellery",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "quote": "Exceptional technical skills and great attention to modern architectural aesthetics. The interactive estate walkthrough runs smoothly with outstanding performance.",
+      "author": "Creative Director",
+      "company": "Villa Horizon",
+      "rating": 5
+    }
+  ],
+  "resume": {
+    "summary": "Results-driven Full Stack Developer focused on building high-performing, scalable and visually stunning websites and web applications using React, Next.js, Node.js, PHP, and modern tools.",
+    "education": [
+      {
+        "degree": "Bachelor of Engineering in Computer Science",
+        "institution": "Pune University",
+        "period": "2020 - 2024",
+        "grade": "First Class with Distinction"
+      }
+    ],
+    "certifications": [
+      "Meta Front-End Developer Professional Certificate",
+      "Full Stack Web Development - Modern JavaScript & React",
+      "AWS Certified Cloud Practitioner - Foundational"
+    ]
+  },
+  "skillCategories": [
+    {
+      "title": "Frontend",
+      "skills": ["React", "Next.js", "Tailwind CSS", "JavaScript", "HTML/CSS"]
+    },
+    {
+      "title": "Backend & DB",
+      "skills": ["Node.js", "PHP", "MySQL", "MongoDB", "Spring Boot"]
+    },
+    {
+      "title": "Tools & Cloud",
+      "skills": ["Git", "Docker", "Figma", "AWS", "Postman"]
+    }
+  ],
+  "contact": {
+    "headline": "Have a website idea? Let’s bring it to life.",
+    "subheadline": "I'm open to freelance projects, full-time opportunities, or just a friendly chat about website development.",
+    "email": "ganeshkale030303@gmail.com",
+    "phone": "+91 90284 41589",
+    "location": "Pune, Maharashtra, India",
+    "whatsapp": "https://wa.me/919028441589",
+    "responseTime": "Within 24 hours"
+  }
+}
