@@ -78,7 +78,7 @@ function LazyImage({ src, alt, className = '' }) {
   const [loaded, setLoaded] = useState(false);
 
   return (
-    <div className="relative w-full h-full overflow-hidden bg-slate-900">
+    <div className="relative w-full h-full overflow-hidden bg-zinc-950">
       {!loaded && (
         <div className="absolute inset-0 bg-slate-800 animate-pulse"></div>
       )}
@@ -186,7 +186,7 @@ export default function FeaturedProjects() {
 
         {/* 3D Coverflow Stage */}
         <div 
-          className="relative w-full min-h-[420px] sm:min-h-[500px] md:min-h-[560px] flex items-center justify-center py-4"
+          className="relative w-full min-h-[280px] sm:min-h-[350px] md:min-h-[410px] flex items-center justify-center py-2"
           style={{ perspective: '1400px' }}
         >
           {filteredProjects.map((project, idx) => {
@@ -238,7 +238,7 @@ export default function FeaturedProjects() {
             return (
               <motion.div
                 key={project.id}
-                className="absolute w-[88vw] max-w-[480px] sm:max-w-[620px] md:max-w-[760px] lg:max-w-[820px] cursor-pointer"
+                className="absolute w-[88vw] max-w-[460px] sm:max-w-[580px] md:max-w-[700px] lg:max-w-[760px] cursor-pointer"
                 animate={{
                   x: xOffset,
                   rotateY: rotateY,
@@ -294,7 +294,7 @@ export default function FeaturedProjects() {
                     </div>
 
                     {/* Display Screen */}
-                    <div className="relative aspect-[16/10] sm:aspect-[16/9.5] w-full rounded-lg sm:rounded-xl overflow-hidden bg-black mt-1 sm:mt-1.5 border border-zinc-800/80 group">
+                    <div className="relative aspect-[16/8.8] sm:aspect-[16/8] w-full rounded-lg sm:rounded-xl overflow-hidden bg-black mt-1 sm:mt-1.5 border border-zinc-800/80 group">
                       {project.video ? (
                         <LazyVideo
                           src={project.video}
@@ -305,7 +305,7 @@ export default function FeaturedProjects() {
                         <LazyImage
                           src={project.image}
                           alt={project.title}
-                          className="w-full h-full object-cover"
+                          className="w-full h-full object-contain"
                         />
                       )}
 
@@ -313,7 +313,7 @@ export default function FeaturedProjects() {
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
 
                       {/* Floating Bottom Glass Banner / Pill Inside Screen */}
-                      <div className="absolute bottom-2.5 sm:bottom-3.5 left-2.5 right-2.5 sm:left-4 sm:right-4 z-20 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-2.5 sm:p-3.5 border border-white/60 dark:border-zinc-700/70 shadow-2xl flex items-center justify-between gap-3">
+                      <div className="absolute bottom-2 sm:bottom-2.5 left-2 right-2 sm:left-3 sm:right-3 z-20 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-2 sm:p-2.5 border border-white/60 dark:border-zinc-700/70 shadow-2xl flex items-center justify-between gap-3">
                         <div className="min-w-0 flex-1">
                           <h3 className="text-sm sm:text-base font-bold text-zinc-900 dark:text-white leading-tight truncate">
                             {project.title}
@@ -367,12 +367,12 @@ export default function FeaturedProjects() {
                   </div>
                 ) : (
                   /* Side Angled Card (Pure Rounded Image Card - Matching Reference) */
-                  <div className="relative aspect-[16/10] sm:aspect-[16/9.5] w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-zinc-200/50 dark:border-zinc-700/50 group select-none transition-all duration-300">
+                  <div className="relative aspect-[16/8.8] sm:aspect-[16/8] w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-zinc-200/50 dark:border-zinc-700/50 group select-none transition-all duration-300">
                     {/* Screen Thumbnail - Fully Grayscale */}
                     <img
                       src={project.image}
                       alt={project.title}
-                      className="w-full h-full object-cover filter grayscale contrast-90 brightness-95 group-hover:brightness-100 transition-all duration-300"
+                      className="w-full h-full object-contain bg-zinc-950 filter grayscale contrast-90 brightness-95 group-hover:brightness-100 transition-all duration-300"
                     />
                     <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors" />
 

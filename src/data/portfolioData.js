@@ -13,6 +13,7 @@ import cybaemAiRxImg from '../assets/cybaem-ai-prescription.svg';
 import cybaemLicenseImg from '../assets/cybaem-license.svg';
 import cdacParamShavakImg from '../assets/cdac-param-shavak.svg';
 import nakshikarsImg from '../assets/cybaem-nakshikars.jpg';
+import dreamlandImg from '../assets/project-dreamland.jpg';
 
 export const personalInfo = {
   name: "Ganesh Kale",
@@ -233,7 +234,20 @@ export const projectsList = [
     description: "A creative atelier website crafting paintings, murals, sculptures, signages, branding, and digital design for homes, hotels, corporates, and cultural spaces.",
     image: nakshikarsImg,
     tags: ["React", "Tailwind CSS", "Responsive UI", "Business Website"],
-    liveUrl: "https://nakshikarsstudio.com/",
+    liveUrl: "https://nakshikars-studio.netlify.app/",
+    featured: true
+  },
+  {
+    id: "dreamland-properties",
+    title: "Dreamland Properties",
+    subtitle: "Premium Living in Satara • Real Estate",
+    badge: "Real Estate",
+    badgeColor: "bg-amber-50 text-amber-800 border border-amber-200",
+    category: "Business Websites",
+    description: "Thoughtfully planned residential spaces in Satara, where modern living meets a peaceful tomorrow. Features project showcases, insights, and interactive inquiry workflows.",
+    image: dreamlandImg,
+    tags: ["React", "Tailwind CSS", "Real Estate", "Netlify"],
+    liveUrl: "https://dreamlandproperty.netlify.app/",
     featured: true
   }
 ];
