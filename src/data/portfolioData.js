@@ -97,6 +97,33 @@ export const projectsList = [
     featured: true
   },
   {
+    id: "nakshikars-studio",
+    title: "Nakshikar's Studio",
+    subtitle: "Creative Atelier • Paintings, Murals & Bespoke Art",
+    badge: "Cybaem Tech • Business Website",
+    badgeColor: "bg-amber-50 text-amber-800 border border-amber-200",
+    category: "Business Websites",
+    company: "Cybaem Tech Pvt. Ltd.",
+    description: "A creative atelier website crafting paintings, murals, sculptures, signages, branding, and digital design for homes, hotels, corporates, and cultural spaces.",
+    image: nakshikarsImg,
+    tags: ["React", "Tailwind CSS", "Responsive UI", "Business Website"],
+    liveUrl: "https://nakshikars-studio.netlify.app/",
+    featured: true
+  },
+  {
+    id: "dreamland-properties",
+    title: "Dreamland Properties",
+    subtitle: "Premium Living in Satara • Real Estate",
+    badge: "Real Estate",
+    badgeColor: "bg-amber-50 text-amber-800 border border-amber-200",
+    category: "Business Websites",
+    description: "Thoughtfully planned residential spaces in Satara, where modern living meets a peaceful tomorrow. Features project showcases, insights, and interactive inquiry workflows.",
+    image: dreamlandImg,
+    tags: ["React", "Tailwind CSS", "Real Estate", "Netlify"],
+    liveUrl: "https://dreamlandproperty.netlify.app/",
+    featured: true
+  },
+  {
     id: "aevora-blue",
     title: "Aevora",
     subtitle: "Fine Properties & Architectural Residences | Pune",
@@ -221,33 +248,6 @@ export const projectsList = [
     description: "Developed the Param Shavak Sales Portal using the MERN stack to support online product sales, multi-variant management, JWT authentication, and automated order notifications.",
     image: cdacParamShavakImg,
     tags: ["MongoDB", "Express.js", "React.js", "Node.js", "JWT"],
-    featured: true
-  },
-  {
-    id: "nakshikars-studio",
-    title: "Nakshikar's Studio",
-    subtitle: "Creative Atelier • Paintings, Murals & Bespoke Art",
-    badge: "Cybaem Tech • Business Website",
-    badgeColor: "bg-amber-50 text-amber-800 border border-amber-200",
-    category: "Business Websites",
-    company: "Cybaem Tech Pvt. Ltd.",
-    description: "A creative atelier website crafting paintings, murals, sculptures, signages, branding, and digital design for homes, hotels, corporates, and cultural spaces.",
-    image: nakshikarsImg,
-    tags: ["React", "Tailwind CSS", "Responsive UI", "Business Website"],
-    liveUrl: "https://nakshikars-studio.netlify.app/",
-    featured: true
-  },
-  {
-    id: "dreamland-properties",
-    title: "Dreamland Properties",
-    subtitle: "Premium Living in Satara • Real Estate",
-    badge: "Real Estate",
-    badgeColor: "bg-amber-50 text-amber-800 border border-amber-200",
-    category: "Business Websites",
-    description: "Thoughtfully planned residential spaces in Satara, where modern living meets a peaceful tomorrow. Features project showcases, insights, and interactive inquiry workflows.",
-    image: dreamlandImg,
-    tags: ["React", "Tailwind CSS", "Real Estate", "Netlify"],
-    liveUrl: "https://dreamlandproperty.netlify.app/",
     featured: true
   }
 ];
