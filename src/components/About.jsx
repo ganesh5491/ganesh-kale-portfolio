@@ -124,7 +124,7 @@ export default function About({ onOpenResume }) {
 
               {/* Headline */}
               <h2 className="text-3xl sm:text-4xl font-extrabold text-[var(--text-heading)] leading-tight mb-5">
-                Web Developer who turns<br />
+                Full Stack Developer who turns<br />
                 ideas into <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-orange-500 bg-clip-text text-transparent">digital experiences.</span>
               </h2>
 

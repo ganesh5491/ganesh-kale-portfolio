@@ -2,7 +2,7 @@
   "personalInfo": {
     "name": "Ganesh Kale",
     "role": "Full Stack Developer",
-    "title": "Full Stack Web Developer",
+    "title": "Full Stack Developer",
     "email": "ganeshkale030303@gmail.com",
     "phone": "9028441589",
     "phoneFormatted": "+91 90284 41589",
@@ -21,7 +21,7 @@
     }
   },
   "hero": {
-    "badge": "Full Stack Web Developer",
+    "badge": "Full Stack Developer",
     "headline": "I build modern websites that create real impact.",
     "subtitle": "Full Stack Developer focused on building high-performing, scalable and visually stunning websites and web applications using React, Next.js, Node.js, PHP and more.",
     "ctaPrimary": {
@@ -41,7 +41,7 @@
   },
   "about": {
     "badge": "About Me",
-    "headline": "Web Developer who turns ideas into digital experiences.",
+    "headline": "Full Stack Developer who turns ideas into digital experiences.",
     "bio": "I'm Ganesh Kale, a Full Stack Developer with a strong focus on website development, web applications and business solutions. I enjoy creating clean, modern and user-friendly websites that help businesses grow online.",
     "stats": [
       { "value": "2+", "label": "Years Experience" },

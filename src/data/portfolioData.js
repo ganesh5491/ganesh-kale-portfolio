@@ -7,6 +7,12 @@ import linimarsImg from '../assets/project-linimars.png';
 import crmImg from '../assets/project-crm.png';
 import royalRoyceImg from '../assets/project-royal-royce.png';
 import zelixImg from '../assets/project-zelix.png';
+import cybaemCrmImg from '../assets/cybaem-crm.jpg';
+import cybaemHelpdeskImg from '../assets/cybaem-helpdesk.jpg';
+import cybaemAiRxImg from '../assets/cybaem-ai-prescription.svg';
+import cybaemLicenseImg from '../assets/cybaem-license.svg';
+import cdacParamShavakImg from '../assets/cdac-param-shavak.svg';
+import nakshikarsImg from '../assets/cybaem-nakshikars.jpg';
 
 export const personalInfo = {
   name: "Ganesh Kale",
@@ -22,7 +28,7 @@ export const personalInfo = {
   clientSatisfaction: "100%",
   heroHeadline: "I build modern websites that create real impact.",
   heroSubtitle: "Full Stack Developer focused on building high-performing, scalable and visually stunning websites and web applications using React, Next.js, Node.js, PHP and more.",
-  aboutHeadline: "Web Developer who turns ideas into digital experiences.",
+  aboutHeadline: "Full Stack Developer who turns ideas into digital experiences.",
   aboutBio: "I'm Ganesh Kale, a Full Stack Developer with a strong focus on website development, web applications and business solutions. I enjoy creating clean, modern and user-friendly websites that help businesses grow online.",
   socialLinks: {
     github: "https://github.com",
@@ -149,6 +155,86 @@ export const projectsList = [
     image: trekkingImg,
     tags: ["React", "Tailwind CSS", "WhatsApp API", "Netlify"],
     liveUrl: "https://trekkinggk-company.netlify.app/"
+  },
+  {
+    id: "cybaem-crm-sales",
+    title: "CRM & Sales Management System",
+    subtitle: "Java / Spring Boot / React / SQL",
+    badge: "Cybaem Tech • Enterprise",
+    badgeColor: "bg-blue-50 text-blue-700 border border-blue-200",
+    category: "Enterprise",
+    company: "Cybaem Tech Pvt. Ltd.",
+    description: "Developed CRM functionality for managing leads, sales pipelines, customer information, and business dashboards.",
+    image: cybaemCrmImg,
+    tags: ["Java", "Spring Boot", "React", "SQL"],
+    featured: true
+  },
+  {
+    id: "cybaem-helpdesk",
+    title: "Helpdesk Management System",
+    subtitle: "Full Stack Development",
+    badge: "Cybaem Tech • Enterprise",
+    badgeColor: "bg-indigo-50 text-indigo-700 border border-indigo-200",
+    category: "Enterprise",
+    company: "Cybaem Tech Pvt. Ltd.",
+    description: "Worked on a support management application for handling service requests, ticket workflows, and issue tracking.",
+    image: cybaemHelpdeskImg,
+    tags: ["Full Stack", "REST APIs", "Ticket Workflows", "RBAC"],
+    featured: true
+  },
+  {
+    id: "cybaem-ai-prescription",
+    title: "AI Prescription Scanner",
+    subtitle: "React Native / FastAPI / Gemini AI",
+    badge: "Cybaem Tech • AI & Mobile",
+    badgeColor: "bg-emerald-50 text-emerald-700 border border-emerald-200",
+    category: "Enterprise",
+    company: "Cybaem Tech Pvt. Ltd.",
+    description: "Built an AI-powered application to extract prescription information from medical document images.",
+    image: cybaemAiRxImg,
+    tags: ["React Native", "FastAPI", "Gemini AI", "OCR"],
+    liveUrl: "https://prescription-scanner-beige.vercel.app/",
+    featured: true
+  },
+  {
+    id: "cybaem-license",
+    title: "License Management System",
+    subtitle: "Full Stack Development",
+    badge: "Cybaem Tech • Enterprise",
+    badgeColor: "bg-purple-50 text-purple-700 border border-purple-200",
+    category: "Enterprise",
+    company: "Cybaem Tech Pvt. Ltd.",
+    description: "A centralized system to manage software licenses, track license allocation, and monitor validity and expiration dates. Simplifies license administration, improves visibility, and ensures efficient license management.",
+    image: cybaemLicenseImg,
+    tags: ["Full Stack", "License Tracking", "Allocation", "Expiration Alerts"],
+    featured: true
+  },
+  {
+    id: "cdac-param-shavak",
+    title: "Param Shavak Sales Portal",
+    subtitle: "MongoDB / Express.js / React.js / Node.js",
+    badge: "C-DAC • MERN Stack",
+    badgeColor: "bg-blue-50 text-blue-700 border border-blue-200",
+    category: "Web Applications",
+    company: "Centre for Development of Advanced Computing (C-DAC)",
+    description: "Developed the Param Shavak Sales Portal using the MERN stack to support online product sales, multi-variant management, JWT authentication, and automated order notifications.",
+    image: cdacParamShavakImg,
+    tags: ["MongoDB", "Express.js", "React.js", "Node.js", "JWT"],
+    featured: true
+  },
+  {
+    id: "nakshikars-studio",
+    title: "Nakshikar's Studio",
+    subtitle: "Creative Atelier • Paintings, Murals & Bespoke Art",
+    badge: "Cybaem Tech • Business Website",
+    badgeColor: "bg-amber-50 text-amber-800 border border-amber-200",
+    category: "Business Websites",
+    company: "Cybaem Tech Pvt. Ltd.",
+    description: "A creative atelier website crafting paintings, murals, sculptures, signages, branding, and digital design for homes, hotels, corporates, and cultural spaces.",
+    image: nakshikarsImg,
+    tags: ["React", "Tailwind CSS", "Responsive UI", "Business Website"],
+    liveUrl: "https://nakshikarsstudio.com/",
+    featured: true
   }
 ];
 
@@ -353,17 +439,60 @@ export const resumeDetails = {
 
 export const experiences = [
   {
-    id: "full-stack",
-    company: "Professional Experience",
+    id: "cybaem-tech",
+    company: "Cybaem Tech Pvt. Ltd.",
     role: "Full Stack Developer",
-    period: "2+ Years Experience",
+    period: "August 2025 – Present",
     location: "Pune, India",
+    type: "Full-Time",
     highlights: [
-      "Developing and maintaining web applications, portals, CRM, LMS and client websites.",
-      "Working with React, Node.js, MySQL and modern web technologies.",
-      "Collaborating with clients to deliver scalable solutions."
+      "Developed and maintained production-grade applications using Java, Spring Boot, React.js, Node.js, Express.js, and relational and NoSQL databases.",
+      "Designed and integrated secure RESTful APIs with JWT authentication, Role-Based Access Control (RBAC), input validation, and exception handling.",
+      "Implemented backend business logic and database integrations using Spring Boot, Node.js, MySQL, PostgreSQL, and MongoDB.",
+      "Improved application performance by approximately 45% through SQL query optimization, server-side pagination, and persistence-layer improvements.",
+      "Containerized applications using Docker and implemented CI/CD pipelines to streamline build, testing, and deployment workflows.",
+      "Worked with AWS EC2, S3, and RDS for application deployment, file storage, and database management.",
+      "Collaborated in Agile development processes, code reviews, debugging, and technical discussions to deliver reliable software solutions."
     ],
-    skills: ["React", "Node.js", "MySQL", "Tailwind CSS", "JavaScript"]
+    skills: [
+      "Java",
+      "Spring Boot",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Docker",
+      "AWS",
+      "Git",
+      "REST APIs"
+    ]
+  },
+  {
+    id: "cdac-pune",
+    company: "Centre for Development of Advanced Computing (C-DAC)",
+    role: "Full Stack Developer Intern",
+    period: "March 2024 – June 2024",
+    location: "Pune, India",
+    type: "Internship",
+    highlights: [
+      "Developed the Param Shavak Sales Portal using the MERN stack to support online product sales and management of multiple product variants.",
+      "Built backend services using Node.js and Express.js, implementing REST APIs, business logic, and database operations.",
+      "Developed responsive user interfaces using React.js and integrated frontend components with backend APIs.",
+      "Implemented JWT-based authentication and protected application resources to improve security and access control.",
+      "Automated email notifications and order-processing workflows, reducing manual operational effort by approximately 50%."
+    ],
+    skills: [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "JavaScript",
+      "REST APIs",
+      "JWT"
+    ]
   }
 ];
 

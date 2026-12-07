@@ -337,6 +337,15 @@ export default function FeaturedProjects() {
                               <ExternalLink size={13} />
                             </a>
                           )}
+                          {!project.liveUrl && !project.githubUrl && project.badge && (
+                            <span
+                              className={`inline-flex items-center px-3 py-1.5 rounded-full text-[11px] font-bold ${
+                                project.badgeColor || 'bg-zinc-100 text-zinc-800 border border-zinc-200'
+                              }`}
+                            >
+                              {project.badge}
+                            </span>
+                          )}
                           {project.githubUrl && (
                             <a
                               href={project.githubUrl}

@@ -32,7 +32,7 @@ export default function Hero({ onOpenResume }) {
           {/* Top Pill */}
           <div className="theme-pill mb-6">
             <Sparkles size={13} className="text-blue-600 animate-pulse" />
-            <span className="font-bold tracking-wider uppercase text-[11px]">Full Stack Web Developer</span>
+            <span className="font-bold tracking-wider uppercase text-[11px]">Full Stack Developer</span>
           </div>
 
           {/* Main Headline */}

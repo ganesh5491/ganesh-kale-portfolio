@@ -2,7 +2,8 @@ import React, { useRef, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Code2, Monitor, Database, Gauge, Terminal, CheckCircle2 } from 'lucide-react';
+import { Code2, Monitor, Database, Gauge, Terminal, CheckCircle2, Building2, MapPin, Calendar } from 'lucide-react';
+import { experiences } from '../data/portfolioData';
 
 export default function WorkExperience({ onOpenResume }) {
   const sectionRef = useRef(null);
@@ -184,6 +185,80 @@ export default function WorkExperience({ onOpenResume }) {
               </motion.div>
             </div>
 
+          </div>
+
+          {/* Horizontal Professional Experience Sections */}
+          <div className="relative z-10 flex flex-col gap-5 sm:gap-6 mb-10">
+            {experiences.map((exp, idx) => (
+              <div
+                key={exp.id}
+                className="rounded-2xl bg-slate-50/80 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/80 p-5 sm:p-6 hover:border-blue-500/40 hover:shadow-md transition-all duration-300"
+              >
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-7 items-start">
+                  {/* Left Column: Role, Company, Period, Location & Tech Stack */}
+                  <div className="lg:col-span-4 flex flex-col justify-between lg:border-r lg:border-slate-200/80 dark:lg:border-slate-700/80 lg:pr-6">
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h3 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white leading-tight">
+                          {exp.role}
+                        </h3>
+                        {idx === 0 && (
+                          <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 text-[11px] font-bold">
+                            Present
+                          </span>
+                        )}
+                      </div>
+
+                      <p className="mt-1.5 flex items-center gap-1.5 text-sm font-bold text-blue-600 dark:text-blue-400">
+                        <Building2 size={14} className="shrink-0" />
+                        <span>{exp.company}</span>
+                      </p>
+
+                      <div className="mt-3 flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+                        <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/80 text-slate-700 dark:text-slate-300 font-semibold">
+                          <Calendar size={12} className="text-blue-600 dark:text-blue-400 shrink-0" />
+                          {exp.period}
+                        </span>
+                        <span className="inline-flex items-center gap-1 text-[11px]">
+                          <MapPin size={11} className="shrink-0" />
+                          {exp.location}
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* Technologies */}
+                    <div className="mt-4 pt-3.5 border-t border-slate-200/80 dark:border-slate-700/70 flex flex-wrap gap-1.5 items-center">
+                      <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400 mr-1">
+                        Technologies:
+                      </span>
+                      {exp.skills.map((skill) => (
+                        <span
+                          key={skill}
+                          className="px-2.5 py-0.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-700 text-[11px] font-semibold text-slate-700 dark:text-slate-200"
+                        >
+                          {skill}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Right Column: Highlights */}
+                  <div className="lg:col-span-8">
+                    <ul className="space-y-2">
+                      {exp.highlights.map((bullet, bIdx) => (
+                        <li
+                          key={bIdx}
+                          className="flex items-start gap-2 text-xs sm:text-[13px] text-slate-600 dark:text-slate-300 leading-relaxed"
+                        >
+                          <CheckCircle2 size={14} className="text-blue-600 dark:text-blue-400 mt-0.5 shrink-0" />
+                          <span>{bullet}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            ))}
           </div>
 
           {/* Bottom Highlights Row (4 items with dividers) */}

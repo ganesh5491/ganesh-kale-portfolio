@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="140" cy="110" r="220" fill="#BFDBFE" opacity="0.3"/>
+  <circle cx="1060" cy="640" r="240" fill="#C7D2FE" opacity="0.3"/>
+
+  <!-- Main Dashboard Frame -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="55" width="1060" height="640" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <!-- Left Sidebar -->
+    <rect x="70" y="55" width="210" height="640" rx="24" fill="#0F172A"/>
+    <rect x="256" y="55" width="24" height="640" fill="#0F172A"/>
+
+    <rect x="94" y="84" width="34" height="34" rx="10" fill="url(#blueGrad)"/>
+    <text x="111" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">PS</text>
+    <text x="138" y="99" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Param Shavak</text>
+    <text x="138" y="114" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#94A3B8">Sales Portal • C-DAC</text>
+
+    <!-- Sidebar Nav Items -->
+    <rect x="90" y="148" width="170" height="38" rx="10" fill="#2563EB"/>
+    <text x="112" y="172" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Sales Dashboard</text>
+
+    <text x="112" y="216" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">Orders &amp; Invoices</text>
+    <text x="112" y="254" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">Product Variants</text>
+    <text x="112" y="292" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">Customer Leads</text>
+    <text x="112" y="330" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">Email Workflows</text>
+
+    <!-- Sidebar Bottom Status -->
+    <rect x="90" y="595" width="170" height="74" rx="14" fill="#1E293B"/>
+    <text x="106" y="620" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#38BDF8">ORDER AUTOMATION</text>
+    <text x="106" y="642" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">-50% Manual</text>
+    <text x="106" y="658" font-family="system-ui, sans-serif" font-size="10" fill="#94A3B8">Auto Email + JWT Auth</text>
+
+    <!-- Top Bar -->
+    <text x="310" y="102" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#0F172A">Sales Overview</text>
+    <text x="310" y="120" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#64748B">Real-time revenue, multi-variant orders &amp; conversion analytics</text>
+
+    <rect x="860" y="82" width="118" height="32" rx="16" fill="#F1F5F9" stroke="#E2E8F0"/>
+    <text x="919" y="102" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#334155">FY 2024 • Q2</text>
+    <rect x="988" y="82" width="114" height="32" rx="16" fill="url(#blueGrad)"/>
+    <text x="1045" y="102" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Export Report</text>
+
+    <!-- 4 KPI Cards -->
+    <rect x="310" y="146" width="186" height="88" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="328" y="172" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">TOTAL SALES</text>
+    <text x="328" y="206" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#0F172A">₹4.82 Cr</text>
+    <text x="438" y="206" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#10B981">+28%</text>
+
+    <rect x="512" y="146" width="186" height="88" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="530" y="172" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">ORDERS CLOSED</text>
+    <text x="530" y="206" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#2563EB">148</text>
+    <text x="590" y="206" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#10B981">+19%</text>
+
+    <rect x="714" y="146" width="186" height="88" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="732" y="172" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">ACTIVE VARIANTS</text>
+    <text x="732" y="206" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#4F46E5">12</text>
+    <text x="774" y="206" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748B">HPC Units</text>
+
+    <rect x="916" y="146" width="186" height="88" rx="16" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="934" y="172" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#047857">CONVERSION</text>
+    <text x="934" y="206" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#059669">34.6%</text>
+    <text x="1020" y="206" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#059669">+6.2%</text>
+
+    <!-- Monthly Sales Chart -->
+    <rect x="310" y="254" width="490" height="225" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="332" y="284" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Monthly Sales Revenue</text>
+    <text x="778" y="284" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#2563EB">MERN Analytics</text>
+
+    <!-- Grid lines -->
+    <line x1="332" y1="320" x2="778" y2="320" stroke="#F1F5F9"/>
+    <line x1="332" y1="365" x2="778" y2="365" stroke="#F1F5F9"/>
+    <line x1="332" y1="410" x2="778" y2="410" stroke="#F1F5F9"/>
+    <line x1="332" y1="445" x2="778" y2="445" stroke="#E2E8F0"/>
+
+    <!-- Bars -->
+    <rect x="352" y="385" width="38" height="60" rx="6" fill="#BFDBFE"/>
+    <rect x="412" y="360" width="38" height="85" rx="6" fill="#93C5FD"/>
+    <rect x="472" y="340" width="38" height="105" rx="6" fill="#60A5FA"/>
+    <rect x="532" y="352" width="38" height="93" rx="6" fill="#60A5FA"/>
+    <rect x="592" y="318" width="38" height="127" rx="6" fill="#3B82F6"/>
+    <rect x="652" y="302" width="38" height="143" rx="6" fill="url(#barGrad)"/>
+    <rect x="712" y="294" width="38" height="151" rx="6" fill="#2563EB"/>
+
+    <text x="371" y="464" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#64748B">Jan</text>
+    <text x="431" y="464" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#64748B">Feb</text>
+    <text x="491" y="464" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#64748B">Mar</text>
+    <text x="551" y="464" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#64748B">Apr</text>
+    <text x="611" y="464" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#64748B">May</text>
+    <text x="671" y="464" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#64748B">Jun</text>
+    <text x="731" y="464" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#2563EB">Jul</text>
+
+    <!-- Sales by Variant Card -->
+    <rect x="818" y="254" width="284" height="225" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="838" y="284" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Sales by Variant</text>
+
+    <text x="838" y="320" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#334155">Param Shavak AI Pro</text>
+    <text x="1080" y="320" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#2563EB">48%</text>
+    <rect x="838" y="328" width="242" height="8" rx="4" fill="#F1F5F9"/>
+    <rect x="838" y="328" width="150" height="8" rx="4" fill="#2563EB"/>
+
+    <text x="838" y="366" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#334155">Param Shavak Core</text>
+    <text x="1080" y="366" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#4F46E5">32%</text>
+    <rect x="838" y="374" width="242" height="8" rx="4" fill="#F1F5F9"/>
+    <rect x="838" y="374" width="106" height="8" rx="4" fill="#4F46E5"/>
+
+    <text x="838" y="412" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#334155">Param Shavak Bio/Edu</text>
+    <text x="1080" y="412" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#10B981">20%</text>
+    <rect x="838" y="420" width="242" height="8" rx="4" fill="#F1F5F9"/>
+    <rect x="838" y="420" width="72" height="8" rx="4" fill="#10B981"/>
+
+    <!-- Recent Sales Orders Table -->
+    <rect x="310" y="498" width="792" height="172" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="332" y="528" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Recent Sales Orders</text>
+    <text x="1080" y="528" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#10B981">Auto-Email Dispatched</text>
+
+    <line x1="332" y1="544" x2="1080" y2="544" stroke="#E2E8F0"/>
+
+    <text x="332" y="574" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F172A">#ORD-2408</text>
+    <text x="440" y="574" font-family="system-ui, sans-serif" font-size="12" fill="#475569">IIT Research Lab</text>
+    <text x="640" y="574" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Shavak AI Pro (2x)</text>
+    <text x="850" y="574" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F172A">₹42,50,000</text>
+    <rect x="980" y="558" width="96" height="24" rx="12" fill="#ECFDF5"/>
+    <text x="1028" y="574" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#059669">Confirmed</text>
+
+    <line x1="332" y1="594" x2="1080" y2="594" stroke="#F1F5F9"/>
+
+    <text x="332" y="622" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F172A">#ORD-2407</text>
+    <text x="440" y="622" font-family="system-ui, sans-serif" font-size="12" fill="#475569">SPPU Biotech Dept</text>
+    <text x="640" y="622" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Shavak Bio/Edu (1x)</text>
+    <text x="850" y="622" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F172A">₹18,90,000</text>
+    <rect x="980" y="606" width="96" height="24" rx="12" fill="#EFF6FF"/>
+    <text x="1028" y="622" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#2563EB">Dispatched</text>
+  </g>
+</svg>
